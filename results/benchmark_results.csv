@@ -1,0 +1,15 @@
+instance,num_jobs,num_machines,milp_makespan,milp_status,milp_time_s,ga_makespan,ga_time_s,ga_vs_milp_gap_%,sa_makespan,sa_time_s,sa_vs_milp_gap_%,best_heuristic_makespan
+brandimarte/mk01.txt,10,6,45.0,maxTimeLimit,300.41,48,1.04,6.7,42,0.92,-6.7,42
+brandimarte/mk02.txt,10,6,33.999999,maxTimeLimit,301.47,38,1.19,11.8,30,1.14,-11.8,30
+brandimarte/mk03.txt,15,8,,noFeasibleSolution (RuntimeError),304.29,265,3.56,,221,2.7,,221
+brandimarte/mk04.txt,15,8,114.99999999999994,maxTimeLimit,300.78,80,2.3,-30.4,72,2.19,-37.4,72
+brandimarte/mk05.txt,15,4,,noFeasibleSolution (RuntimeError),301.42,194,2.27,,178,1.89,,178
+brandimarte/mk06.txt,10,10,,noFeasibleSolution (RuntimeError),304.9,127,3.0,,108,2.97,,108
+brandimarte/mk07.txt,20,5,487.0,maxTimeLimit,302.91,192,2.59,-60.6,155,2.02,-68.2,155
+brandimarte/mk08.txt,20,10,,noFeasibleSolution (RuntimeError),302.78,550,4.94,,594,4.98,,550
+brandimarte/mk09.txt,20,10,,noFeasibleSolution (RuntimeError),308.52,424,6.22,,476,5.9,,424
+brandimarte/mk10.txt,20,15,,noFeasibleSolution (RuntimeError),314.73,357,4.87,,419,4.19,,357
+kacem/kacem1.txt,4,5,11.0,optimal,0.5,11,0.33,0.0,11,0.13,0.0,11
+kacem/kacem2.txt,10,7,11.0,optimal,82.83,16,0.52,45.5,13,0.33,18.2,13
+kacem/kacem3.txt,10,10,7.0,optimal,10.92,16,0.57,128.6,11,0.31,57.1,11
+kacem/kacem4.txt,15,10,14.999998000000001,maxTimeLimit,304.82,32,1.36,113.3,19,1.1,26.7,19
